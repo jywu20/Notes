@@ -5,9 +5,12 @@ in many (most?) notes core/peripheral arguments mean arguments that are structur
 while in typological literature the distinction is much more metaphorical and often means nothing more than whether a grammatical function frequently appears or not
 (or is based on the nucleus/satellite theory of clause structure in some functional theories of syntax).
 
-Most notes are not well maintained. The currently maintained ones are 
+Most notes are not well maintained. The currently maintained ones are the theoretical sections of 
 - ./Latin/latin-note-5.tex
 - ./Chinese/classical.tex
+
+and
+
 - ./methodology/comparative-method.tex
 
 Intended to be maintained:
@@ -21,5 +24,7 @@ The underlying theory in these notes has been repetitively stated in the grammat
 but not necessarily in a clear way, 
 due to the aforementioned terminological difference (and some theoretical issues I overlooked, like whether the theory of subcategorization in Syntax Within the Word is universally true;
 if so then a compound verb with an unpredictable valency should be regarded as having a single exponent at its core, not two).
-A writeup regarding application of this theory to Sinitic linguistics can be found in ./methodology/汉语语法体系.md.
-See also ./methodology/points-to-consider.md.
+
+- A writeup regarding application of this theory to Sinitic linguistics can be found in ./methodology/汉语语法体系.md.
+- See also ./methodology/points-to-consider.md
+- ./Chinese/文字学.md

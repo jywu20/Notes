@@ -58,9 +58,11 @@ How to covertly talk Distributed Morphology and Cartography points while pretend
   - Low productivity: related to wordhood but not directly 
     - If a morphological process only applies to certain stems, this has to be specified by List B
 
-- Clitics: a very broad concept. There are phonological clitics (to the fat man: to=the=fat man)
+- Clitics: a very broad concept. 
+  - There are phonological clitics (to the fat man: to=the=fat man) which are not 
   - Morphologically a clitic attaches to a word *lately*. But may still be a part of the maximal complex head so no categorical difference with an affix.
-  - e.g. English ['nt]: analyzed by CGEL as a negative suffix (as [don't] moves in V-to-C movement)
+    - e.g. English ['nt]: analyzed by CGEL as a negative suffix (as [don't] moves in V-to-C movement)
+  - A most prototypical clitic should arrive at where it belongs to simply by Local Dislocation, and thus descriptively, it finds its landing site by the linear order.
 
 - Word formation vs. phrasal syntax: no fundamental difference. There can be modification-like processes in word formation ([ethno-music-o-logy]) too and in Sinitic languages, forms like 白大褂 violate the usual adjective order and scope hierarchy; the peculiar behavior means the forms are List B exponents, with regular internal phrasal structure.
   - The distinction ideally has to be made *after* wordhood tests are established.
