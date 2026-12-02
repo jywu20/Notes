@@ -5,7 +5,7 @@ in many (most?) notes core/peripheral arguments mean arguments that are structur
 while in typological literature the distinction is much more metaphorical and often means nothing more than whether a grammatical function frequently appears or not
 (or is based on the nucleus/satellite theory of clause structure in some functional theories of syntax).
 
-Most notes are not well maintained. The currently maintained ones are the theoretical sections of 
+Most notes are not well maintained. Still maintained ones are *the theoretical sections* of 
 - ./Latin/latin-note-5.tex
 - ./Chinese/classical.tex
 
@@ -16,6 +16,8 @@ and
 Intended to be maintained:
 - ./Sino-Tibetan/japhug.tex
 - ./English/note-2.tex
+
+The substantial parts of these notes are to be maintained in projects in Linguistics-new.
 
 Some notes may have a lot of spelling or grammatical mistakes. 
 The theoretical blocks of the unmaintained notes especially may contain factual errors or unusual terminology.

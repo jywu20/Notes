@@ -28,11 +28,12 @@ How to covertly talk Distributed Morphology and Cartography points while pretend
     - Ideally a word has to be described in the construction it heads.
   - Diagnostics: regular morphological processes without clear combinatorial motivation
     - English tense inflection in theory can be expressed by auxiliaries but somehow is attached to the verb stem: it's morphological and a part of the word 
+    - Caveat: pay attention to clitics.
   - Diagnostics: forms with non-inferrable grammatical properties 
-    - No one expects a verb to be transitive: must be a listed exponent; and since there is no need to assume anything adjacent to it is morphologically attached to it, it has to be a grammatical word.
-      - Can be used to prove that Mandarin verb 关心 with a composite verb-object structure is a word? But see below.
+    - This is essentially a diagnostic of exponents: No one expects a verb to be transitive: must be a listed exponent; and since there is no need to assume anything adjacent to it is morphologically attached to it, it has to be a grammatical word.
+      - Can be used to prove that Mandarin verb 关心 with a composite verb-object structure is a word - but see below.
     - Problem with this diagnostics: maximality. 
-      - This diagnostics essentially tests *exponents* and is only applicable in languages with little morphology, where an exponent is a word (or when the surrounding of the exponent doesn't appear to be there due to post-syntactic operations and is relative transparent reflection of hierarchical syntax)
+      - This diagnostics tests *exponents* in fact and therefore is only applicable in languages with little morphology, where an exponent is a word (or when the surrounding of the exponent doesn't appear to be there due to post-syntactic operations and is relative transparent reflection of hierarchical syntax)
       - For instance, that the neo-classical root [geo-] only appears in the modifier position of a compound can be explained by a List B entry. But it's never a word on its own.
     - This diagnostics also reveals a theoretical issue, regarding composite forms like 关心. Here we adopt the theory in Syntax Within the Word, that valency is recorded in List B as whether a root is compatible with a verb frame. And yet if this theory is to be upheld one hundred percent, for compound verbs with idiosyncratic properties, say 关心, it appears that we have to assume that the two morphemes appear as a single Vocabulary Insertion item. 
       - Which sounds absurd because it appears to allow the content of 关心 to vary arbitrarily.
@@ -45,11 +46,16 @@ How to covertly talk Distributed Morphology and Cartography points while pretend
       - On the other hand, certain phenomena like German separable verbs may be dealt with by a version of the copy theory of movement in post-syntactic operations, that is, the preverb part of the verb (like [auf] in [auf-hören]) is copied, and the vocabulary insertion item (which is intransitive) corresponding to [auf-hören] is [√hören, v, auf] -> /hör/, while the auf directional head gets spelt out on its own in another place (before hör, or at the end of the clause). On the other hand we have a [√hören, v, Trans] -> /hör/ entry corresponding to the transitive use of the root [√hören].
         - In this analysis, one can argue that wordhood of [auf-hören] is NOT automatically guaranteed, because the idiosyncratic features of  [auf-hören] (like valency) can be all attributed to the List B entry [√hören, v, auf] -> /hör/. 
         - And thus one may wonder if 关心 and the like can be analyzed in a similar manner. Which does not look natural but is it possible?
+    - Forms argued to be words using this diagnostic can also be argued to be words using the diagnostics of headness below.
   - Diagnostics: the (lexical, not functional) "head" of a phrase is a word.
     - Based on the perception that categorizers like n or v typically hop to a host complex head.
     - This can be an alternative path for us to argue that 关心 is a word, as it's the head of the clause.
     - But there is no guarantee that n is only attached to a subpart of the "head": [compound branch 1] [compound branch 2 - n]
+      - More generally, in a syntax-oriented theory of grammar, parts of a complex verb cannot be categorically distinguished from prototypical clausal dependents. Consider "proofread".
+      - We are essentially assuming - based on our experience working with languages with rich inflection morphology - that structures below prototypical argument structure form complex heads and not XPs. This is lexicalist-like although we do not need the lexicalist hypothesis (lexicalist hypothesis replaced by a post-syntactic modification rule forming a complex head containing v, the verb root and inner clausal dependents).
   - Indirect diagnostics: "lexical integrity"-like patterns, like structural simplicity, etc., which ultimately come from locality of post-syntactic operations
+    - See comparison between nominal attributives and compounding in CGEL
+    - This is comparable to the headness criterion above: we assume that forms constructed by simpler structure-forming processes collapse into complex heads in post-syntactic processing
   - Indirect diagnostics: phonological boundaries without clear phonological motivation (and thus have to originate from morphosyntax)
   - Ultimately, by asserting that all languages have grammatical wordhood (as maximal complex heads), we're saying that the formal complexity class of natural language grammars is roughly that demarcated by Distributed Morphology-like grammars. A corpus of a concrete language may receive multiple conflicting analyses with inconsistent definition of wordhood, which do not invalidate the grammatical framework and may in fact be a hotbed of grammatical evolution.
       
