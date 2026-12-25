@@ -65,6 +65,10 @@ How to covertly talk Distributed Morphology and Cartography points while pretend
   - Low productivity: related to wordhood but not directly 
     - If a morphological process only applies to certain stems, this has to be specified by List B
 
+- The concept of word is unclear even for English
+  - CGEL (pp. 448-451) considers "London colleges" a composite nominal i.e. not a single word
+  - And yet "American history teacher" - in the paper The lexicalist hypothesis: Both wrong and  superfluous (example 54) - is structurally comparable to "London colleges" and yet is sometimes cited as an example of how you can't move things out of a word. Which is an analysis the paper refutes. 
+
 - Clitics: a very broad concept. 
   - There are phonological clitics (to the fat man: to=the=fat man) which are not 
   - Morphologically a clitic attaches to a word *lately*. But may still be a part of the maximal complex head so no categorical difference with an affix.
